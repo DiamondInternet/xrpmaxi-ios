@@ -1,0 +1,36 @@
+{
+ "trackId": 6811199514,
+ "trackName": "XRPMaxi",
+ "version": "1.1",
+ "minimumOsVersion": "17.0",
+ "genres": [
+  "Finance",
+  "News"
+ ],
+ "releaseDate": "2026-09-22T07:00:00Z",
+ "trackViewUrl": "https://apps.apple.com/gb/app/xrpmaxi/id6811199514?uo=4",
+ "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/20/57/28205741-ad68-f4de-4e33-c4a424ddd0ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+ "screenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/9d/42/ac9d426d-3d3a-8ca4-e4c5-6e2e4a38ba14/01-home.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/4c/ee/aa4cee56-ab3e-1519-5892-c00aa63c97a5/02-rank.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/27/b1/df27b131-c08b-0dd5-be2b-d5d077f5dd52/05-pulse.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/7d/e6/4b7de67d-e441-eff5-8e03-504c2f683863/03-globe.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/9b/92/809b920a-f5bc-ed9a-75c8-57df98238225/04-trades.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/a7/16/ada71656-96f3-5088-4d4d-e6fc046f54d3/10-news.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/9c/4c/4d9c4c23-a83c-7d5f-91b8-a1a16c38cb8b/05-lab-price.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/2c/31/e92c3182-473c-242e-8f45-6365d6399f2c/06-lab-marketcap.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/93/c9/8593c9c9-1d5b-be21-f57b-d03637e63eb9/07-lab-utility.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/79/21/137921b4-4eec-4a87-cb99-dbf31d46bbfd/08-lab-stack.png/320x480bb.jpg"
+ ],
+ "ipadScreenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/5e/e0/db5ee0d5-436d-3333-66ec-9c453ab6b18e/01-home.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/55/47/485547b7-f8eb-23a8-c967-449bae36ceb2/02-rank.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/e8/0c/8ae80c1d-c0d6-022e-be85-20a13e74b3e4/03-globe.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/19/c5/4919c583-25b0-4858-2e4b-ae0d52fb26bf/04-trades.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/5f/1a/a25f1ab9-f0fe-c895-79f1-6b7eb7cb9735/05-pulse.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/c4/05/2cc405ef-1925-24cd-996a-dc6278fb0af3/07-news.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/fb/7c/62fb7cac-bf39-55eb-533b-52e208e5f9aa/06-lab.png/360x480bb.jpg"
+ ],
+ "formattedPrice": "Free",
+ "userRatingCount": 0
+}

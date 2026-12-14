@@ -1,0 +1,20 @@
+XRP Maxi is the XRP-first cockpit for your iPhone — your stack, your XRPL account rank, a live payment-corridor globe, whale activity, news and scenario tools. Read-only and private by design.
+
+WHAT YOU GET
+• Your XRP at a glance — track a public XRPL address or a manual balance, with live value in your local currency and 24-hour change.
+• Your rank — see where your stack sits among funded XRPL accounts, a rank ladder, aquatic tiers from minnow to whale, and how much more XRP it takes to reach the next rung.
+• The live globe — a real, spinnable MapKit globe. Corridors mode lights up documented cross-border routes with live ledger activity. Trades mode maps real trades from major exchanges by the fiat currency of each trade, with 24-hour volumes and live buy/sell colour.
+• Whale Watch — stream large XRP transfers live while the app is open, with a threshold you choose.
+• XRP-first news — a focused feed with an optional wider-crypto toggle, bookmarks and an in-app reader.
+• Maxi Lab — explore hypothetical price and market-cap scenarios. Every assumption is shown on screen; it is never a prediction.
+• Widgets — My Rank, My Stack, XRP Price, Whale Watch and News for your Home and Lock Screen.
+
+PRIVATE BY DESIGN
+• No account, no login, no password.
+• Read-only: the app never asks for your seed phrase or private keys and can never move your XRP.
+• No analytics, no tracking, no ads. Your data stays on your device.
+
+HONEST BY DESIGN
+XRP Maxi never blurs three kinds of information: verified facts (your balance, market price, validated transactions, live trades), your snapshot-based rank (clearly timestamped), and hypothetical scenarios (your own assumptions). It never fabricates data.
+
+XRP Maxi is an independent application. It is not affiliated with or endorsed by Ripple, the XRP Ledger Foundation, or any exchange, and does not provide financial advice. Cryptocurrency is volatile and you may lose money — always do your own research.
