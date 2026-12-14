@@ -45,4 +45,4 @@ Ideas and bug reports are welcome through [xrpmaxi.app](https://xrpmaxi.app). Is
 
 ---
 
-Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamond-internet](https://github.com/diamond-internet).
+Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamondinternet](https://github.com/diamondinternet).
